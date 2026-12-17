@@ -79,9 +79,8 @@ course environment and data files.
    choose **Python Environments**, and select the same `.venv` environment
    running Python 3.13.
 
-VS Code now starts the notebook backend when you run a cell. You do not need to
-run `uv run jupyter lab` or create a separately registered kernel named
-`compss211`.
+VS Code starts the notebook backend when you run a cell. You do not need to
+run `uv run jupyter lab`.
 
 ### Optional: use JupyterLab in a browser
 

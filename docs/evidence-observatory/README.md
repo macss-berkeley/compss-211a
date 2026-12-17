@@ -23,6 +23,6 @@ Inspired by [COMPSS 211A: Computing I](https://github.com/macss-berkeley/compss-
 
 ## Atmosphere
 
-The chamber is now a vaulted moonlit instrument hall with brass orbital frames, an eclipsed moon, procedural stars, lit stone, reflective floor highlights, low drifting haze, suspended dust, and a bloom/vignette compositing pass. The doorway opens gradually and reveals a receding corridor of light. All geometry and effects are generated locally.
+The chamber is a vaulted moonlit instrument hall with brass orbital frames, an eclipsed moon, procedural stars, lit stone, reflective floor highlights, low drifting haze, suspended dust, and a bloom/vignette compositing pass. The doorway opens gradually and reveals a receding corridor of light. All geometry and effects are generated locally.
 
 Optional Web Audio starts only after a gesture. Source tones become unsettled when contributions overlap, and settle into a chord when balanced. Switches, well pulses, and soft footsteps share a generated reverb. Sound can be muted in the header or settings. Reduced motion and text mode remain available; the circuit needs no audio clue.
