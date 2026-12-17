@@ -416,7 +416,7 @@ document.getElementById("sendBtn").addEventListener("click",()=>{
     `<span class="k">"count"</span><span class="p">:</span> <span class="n">412</span><span class="p">,</span><br>`+
     `<span class="k">"per_page"</span><span class="p">:</span> <span class="n">${pp}</span><span class="p">,</span><br>`+
     `<span class="k">"next_cursor"</span><span class="p">:</span> <span class="s">"cur_2Ab9kQ"</span></div></details>`+
-    `<details open><summary><span class="k">"results"</span> <span class="p">(showing 3 of ${Math.min(pp,412)} to keep this short)</span></summary>`+
+    `<details open><summary><span class="k">"results"</span> <span class="p">(showing 3 of ${Math.min(pp,412)})</span></summary>`+
     `<div style="margin-left:4px">${WORKS.map(workHTML).join("")}</div></details>`+
     `<div class="note"><b>Reading order:</b> status code first, then content-type, then the body. "count" is the total number of works that match your filters. "results" holds only this page.</div>`;
 });

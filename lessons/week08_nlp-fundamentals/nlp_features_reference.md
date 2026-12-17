@@ -54,9 +54,9 @@ The comparison retains 1,035 replies with an explicit NTA or YTA marker at the b
 
 For the main AITA comparison, keep the original `body` and let the vectorizers lowercase and tokenize it. Both use `stop_words="english"` and `min_df=5`. The vocabulary retains `nta` and `yta`, which makes the grouping markers visible in the ranked lists. The English stop-word list removes negation words such as `not`; this is one of the representation choices discussed in the lesson.
 
-Monday's AITA exercise builds a whole-word presence feature for `wife`, compares group shares, and reads source replies. Revising the rule to include `partner` is optional. Students then adapt a supplied full-corpus count comparison to TF-IDF. Both methods average each word's value within each group and subtract YTA minus NTA. Positive means a higher group average in YTA. Compare the top-15 lists and calculate mean reply lengths: 45.2 words for NTA and 54.1 for YTA.
+The Monday notebook builds a whole-word presence feature for `wife`, compares group shares, and reads source replies. Revising the rule to include `partner` is optional. It then adapts a full-corpus count comparison to TF-IDF. Both methods average each word's value within each group and subtract YTA minus NTA. Positive means a higher group average in YTA. Compare the top-15 lists and calculate mean reply lengths: 45.2 words for NTA and 54.1 for YTA.
 
-Friday's required lab applies the presence-feature and reading workflow to project data. Building a full word-count matrix is optional. Keep the document IDs, original text, and grouping column together.
+In Friday's lab you build the presence feature and read examples on your project data. Building a full word-count matrix is optional. Keep the document IDs, original text, and grouping column together.
 
 ## Vectorizer choices
 
@@ -85,7 +85,7 @@ For every operation, record the decision rather than calling it "standard cleani
 4. Inspect matrix shape, vocabulary, and nonzero entries.
 5. Inspect individual documents as well as global term rankings.
 6. Distinguish a useful model feature from a social concept.
-7. Match the claim to the corpus. A synthetic teaching corpus is not evidence about Berkeley students or campus opinion.
+7. Match the claim to the corpus. A small or screened sample is not evidence about Reddit users or public opinion.
 
 
 ## Operations you can use in a project
@@ -98,7 +98,7 @@ Keep a table with the document ID, original text, and any grouping variable, suc
 4. **Inspect features.** Use column means and sorting to inspect average counts or TF-IDF weights. Counts reflect occurrences. TF-IDF gives each document a length-normalized set of weights by default. A high average weight can arise from many documents or a few strong contributions, so also check how many documents contain the term.
 5. **Return to the source.** Save IDs with a summary and read complete examples. The first few rows may follow a source-specific order. A fixed random seed makes sample selection repeatable without making the underlying corpus representative.
 
-The Monday comparison uses comments with an explicit leading NTA or YTA marker. Friday uses students’ own project groups and code; use Monday’s AITA notebook for practice before transferring the steps.
+The Monday comparison uses comments with an explicit leading NTA or YTA marker. On Friday you use your own project groups and code; practise on Monday’s AITA notebook first.
 
 ## How this connects to Weeks 9 and 10
 

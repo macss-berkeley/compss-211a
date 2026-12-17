@@ -1496,7 +1496,7 @@ function cmdHelp(){
   });
   outNote('Tab completes names. The up and down arrows bring back earlier commands.');
   outNote('rm works here as it does on your own computer: there is no Trash. reset exists only in this practice terminal.');
-  outNote('Pipes and redirection (| and >) are covered in the primer but do not work here.');
+  outNote('Pipes and redirection (| and >) do not work here.');
 }
 
 function insideCwd(segs){
@@ -1632,7 +1632,7 @@ function execute(raw){
   if (trimmed !== ''){
     var tk = tokenize(raw);
     if (tk.err === 'redir' || tk.err === 'chain'){
-      outNote('sandbox: pipes, redirection, and chaining commands (|, >, >>, &&) are covered in the primer but do not work here.');
+      outNote('sandbox: pipes, redirection, and chaining commands (|, >, >>, &&) do not work here.');
     } else if (tk.err === 'quote'){
       outNote('sandbox: that quote never closed. Close it on the same line and try again.');
     } else if (tk.toks.length){

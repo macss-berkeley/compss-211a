@@ -22,7 +22,7 @@ week) or `?preview=5` (the course as of Week 5); the interactives homepage has t
 and doesn't record activity for the class report. It is a display switch, not a lock.
 **Entire course** remains available for looking ahead; future
 skills are labeled. This is a display filter, not an access restriction. It uses
-the device clock. No “First introduced” filter remains.
+the device clock.
 
 Add or revise skill descriptions, resource links, and `releaseWeek` values there.
 Keep each skill's `id` unchanged: saved ratings are tied to IDs, not row order.
